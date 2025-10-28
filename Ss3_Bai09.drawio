@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Trang-1" id="ietNtH_OBDlJFs0-AwC2">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-18" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="-1120" width="690" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-1" value="Sinh viên" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="214" y="-1080" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-3" value="Đăng nhập" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="214" y="-960" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-4" value="Đăng kí môn học" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="214" y="-840" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-5" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="-YlLrV0-MEi7SdGlw8O8-1" target="-YlLrV0-MEi7SdGlw8O8-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="544" y="-930" as="sourcePoint" />
+            <mxPoint x="464" y="-930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-6" value="" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="-YlLrV0-MEi7SdGlw8O8-3" target="-YlLrV0-MEi7SdGlw8O8-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="544" y="-930" as="sourcePoint" />
+            <mxPoint x="464" y="-930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-7" value="Kiểm tra lịch học" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="494" y="-840" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-8" value="" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="-YlLrV0-MEi7SdGlw8O8-4" target="-YlLrV0-MEi7SdGlw8O8-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="544" y="-730" as="sourcePoint" />
+            <mxPoint x="464" y="-730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-10" value="" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="-YlLrV0-MEi7SdGlw8O8-3" target="-YlLrV0-MEi7SdGlw8O8-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="544" y="-730" as="sourcePoint" />
+            <mxPoint x="464" y="-730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-12" value="Xem môn trùng giờ" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="494" y="-720" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-14" value="Xác nhận đăng kí" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="494" y="-600" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-15" value="" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="-YlLrV0-MEi7SdGlw8O8-12" target="-YlLrV0-MEi7SdGlw8O8-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="544" y="-530" as="sourcePoint" />
+            <mxPoint x="464" y="-530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-16" value="" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="-YlLrV0-MEi7SdGlw8O8-4" target="-YlLrV0-MEi7SdGlw8O8-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="544" y="-730" as="sourcePoint" />
+            <mxPoint x="464" y="-730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-YlLrV0-MEi7SdGlw8O8-17" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="-YlLrV0-MEi7SdGlw8O8-7" target="-YlLrV0-MEi7SdGlw8O8-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="544" y="-830" as="sourcePoint" />
+            <mxPoint x="464" y="-830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
